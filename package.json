@@ -1,10 +1,18 @@
 {
   "name": "dsh-pin-top",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Always-on-top toggle for the DeepSeek Harness desktop window: a pin button in the window caption row, backed by Win32 SetWindowPos.",
   "type": "module",
   "license": "MIT",
-  "author": "kt",
+  "author": "wr229",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wr229/dsh-pin-top.git"
+  },
+  "homepage": "https://github.com/wr229/dsh-pin-top#readme",
+  "bugs": {
+    "url": "https://github.com/wr229/dsh-pin-top/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
