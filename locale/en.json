@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Window pin",
+    "description": "Adds a pin button to the window caption row, left of Minimize. Click it to keep the Harness window above other normal application windows; click again to return to the normal stacking order. The state lives only in this session, the app starts unpinned, and focus, minimize, maximize, restore, and close behave exactly as before.",
+    "detail": "docs/DETAIL.md"
+  }
+}

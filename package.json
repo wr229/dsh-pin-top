@@ -1,0 +1,49 @@
+{
+  "name": "dsh-pin-top",
+  "version": "1.0.0",
+  "description": "Always-on-top toggle for the DeepSeek Harness desktop window: a pin button in the window caption row, backed by Win32 SetWindowPos.",
+  "type": "module",
+  "license": "MIT",
+  "author": "kt",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "always-on-top",
+    "topmost",
+    "win32"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

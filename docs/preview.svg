@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A Harness window pinned above another application window, with the pin button highlighted left of the minimize control">
+  <rect x="286" y="128" width="314" height="146" rx="12" fill="#8A94A8" fill-opacity="0.30" stroke="#8A94A8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="286" y="128" width="314" height="26" rx="12" fill="#8A94A8" fill-opacity="0.28"/>
+  <circle cx="304" cy="141" r="3.5" fill="#8A94A8" fill-opacity="0.7"/>
+  <circle cx="316" cy="141" r="3.5" fill="#8A94A8" fill-opacity="0.7"/>
+  <rect x="308" y="170" width="266" height="10" rx="5" fill="#8A94A8" fill-opacity="0.28"/>
+  <rect x="308" y="192" width="196" height="10" rx="5" fill="#8A94A8" fill-opacity="0.22"/>
+  <rect x="308" y="214" width="232" height="10" rx="5" fill="#8A94A8" fill-opacity="0.22"/>
+
+  <rect x="40" y="44" width="404" height="212" rx="12" fill="#1E2431" stroke="#4A5670" stroke-width="1.5"/>
+  <path d="M40 78h404" stroke="#4A5670" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="132" cy="61" r="4" fill="#4D6BFE"/>
+  <rect x="176" y="57" width="90" height="8" rx="4" fill="#6B778E" fill-opacity="0.55"/>
+
+  <circle cx="336" cy="61" r="12" fill="#4D6BFE"/>
+  <ellipse cx="336" cy="57.5" rx="5" ry="3.4" fill="#FFFFFF"/>
+  <rect x="333.2" y="60.4" width="5.6" height="2.2" rx="1.1" fill="#EAF0FF"/>
+  <path d="M334.3 62.6h3.4L336 66.4z" fill="#EAF0FF"/>
+  <path d="M336 66.4v3.6" stroke="#EAF0FF" stroke-width="1.8" stroke-linecap="round"/>
+
+  <path d="M364 61h11" stroke="#B8C2D6" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="386" y="55.5" width="10" height="10" rx="2" fill="none" stroke="#B8C2D6" stroke-opacity="0.85" stroke-width="1.5"/>
+  <path d="M407 55.5l10 10M417 55.5l-10 10" stroke="#B8C2D6" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round"/>
+
+  <rect x="64" y="100" width="356" height="1.5" fill="#4A5670" fill-opacity="0.55"/>
+  <rect x="64" y="118" width="230" height="10" rx="5" fill="#5C6884" fill-opacity="0.65"/>
+  <rect x="64" y="140" width="316" height="10" rx="5" fill="#5C6884" fill-opacity="0.35"/>
+  <rect x="64" y="162" width="280" height="10" rx="5" fill="#5C6884" fill-opacity="0.35"/>
+  <rect x="64" y="196" width="356" height="34" rx="9" fill="#2A3346" stroke="#4A5670" stroke-width="1.5"/>
+  <circle cx="392" cy="213" r="10" fill="#4D6BFE"/>
+  <path d="M388.5 213h7M392 209.5v7" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
