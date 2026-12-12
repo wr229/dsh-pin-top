@@ -1,6 +1,6 @@
-node_modules/
+﻿node_modules/
 *.tgz
 *.log
-publish.ps1
+publish*.ps1
 .DS_Store
 Thumbs.db
