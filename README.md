@@ -77,6 +77,10 @@ Remove the bundle in **Plugins**. Nothing is written outside the profile, no reg
 - 后台半用 `koffi` 调用 Win32 `SetWindowPos` 翻 `WS_EX_TOPMOST`，并从窗口本身读回状态，不是按钮自己说了算；前台半把按钮画进自绘标题栏。两半通过同源 HTTP 路由通信，所以不用改 preload、不用开 IPC 通道。
 - 依赖 DSH 自带的那份 `koffi`，不下载、不编译任何东西；找不到窗口或加载失败时按钮自动隐藏，不影响本体。
 
+## Credits / 致谢
+
+- **DeepSeek** — the plugin was designed, written and published in a pairing session with DeepSeek (AI coding assistant). 本插件的需求梳理、源码编写、打包与发布由 wr229 与 DeepSeek（AI 编程助手）协作完成。
+
 ## License
 
 MIT
